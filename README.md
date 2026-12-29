@@ -1,41 +1,57 @@
+**中文** | [English](#english)
+
 # 你好，我是 Richard 👋
 
-全栈开发者，**JavaScript 优先**，也喜欢折腾 C++ 和客户端底层。
+全栈开发者，**JavaScript 优先**，也喜欢折腾 C++、Go、Rust 和客户端底层。
 
-平时主要在写 **Web3**、**React Native** 和 **fibjs** 生态相关的开源工具。
+擅长通过架构把 JS 的性能表现优化到极致，并在必要时引入 C++ / Go / Rust 等语言做特定场景的优化。
 
-## 最近在做什么
+## 方向
 
-- **Web3 工具链与基础库**：[Ruban Labs](https://github.com/ruban-labs)
-- **React Native / 移动端工程**：性能优化、手势与底部弹层交互、启动治理
-- **fibjs 生态**：TypeScript on fibjs、服务端渲染沙箱、各类工具
+- **Web3** 工具链与基础库（[Ruban Labs](https://github.com/ruban-labs)）
+- **高性能客户端**：React Native / 移动端性能、手势与底部弹层、启动治理
+- **Agent 全栈开发**
 
 ## 求职中
 
-目前正在找工作，欢迎以下方向的机会：
-
-- **Web3**
-- **高性能客户端**（React Native / 原生移动端 / 桌面端）
-- **Agent 全栈开发**
-
-如果你有合适的岗位、项目，或者只是想聊聊，欢迎在 [Issues](https://github.com/richardo2016/richardo2016/issues) 留言，或通过 [博客](https://js.chenlei.me/) 找到我。
+目前正在找工作，欢迎 **Web3 / 高性能客户端 / Agent 全栈开发** 方向的机会。
+有合适的岗位或想聊聊，欢迎在 [Issues](https://github.com/richardo2016/richardo2016/issues) 留言，或通过 [博客](https://js.chenlei.me/) 联系我。
 
 ## 精选项目
 
 - [`ruban-labs`](https://github.com/ruban-labs) — Web3 assets、交易解析、UI playground
 - [`awesome-native-react`](https://github.com/richardo2016/awesome-native-react) — React Native 原生底层笔记与资料
-- [`fib-typify`](https://github.com/richardo2016/fib-typify) — 用 TypeScript 写 fibjs
-- [`fibjs-mono-starter`](https://github.com/richardo2016/fibjs-mono-starter) — fibjs monorepo starter
 
-## 技术栈
+## 联系
 
-`TypeScript` · `JavaScript` · `React Native` · `Node.js` · `Web3` · `C++`
-
-## 链接
-
-- 博客：[js.chenlei.me](https://js.chenlei.me/)
-- 组织：[github.com/ruban-labs](https://github.com/ruban-labs)
+[博客](https://js.chenlei.me/) · [GitHub](https://github.com/richardo2016) · [Ruban Labs](https://github.com/ruban-labs)
 
 ---
 
-> 做事、写下来、持续学习。
+<a id="english"></a>
+
+# Hi, I'm Richard 👋
+
+Full-stack developer, **JavaScript first** — also comfortable with C++, Go, Rust and low-level client internals.
+
+I push JavaScript performance to its limits through architecture, and bring in C++ / Go / Rust when a specific workload calls for it.
+
+## Focus
+
+- **Web3** tooling & libraries ([Ruban Labs](https://github.com/ruban-labs))
+- **High-performance clients**: React Native / mobile performance, gestures & bottom sheets, startup governance
+- **Agent full-stack development**
+
+## Open to work
+
+I'm currently looking for opportunities in **Web3 / high-performance clients / agent full-stack development**.
+If you have a role or just want to chat, leave a message in [Issues](https://github.com/richardo2016/richardo2016/issues) or reach me via my [blog](https://js.chenlei.me/).
+
+## Selected projects
+
+- [`ruban-labs`](https://github.com/ruban-labs) — Web3 assets, transaction parsing, UI playground
+- [`awesome-native-react`](https://github.com/richardo2016/awesome-native-react) — notes & resources on React Native native internals
+
+## Links
+
+[Blog](https://js.chenlei.me/) · [GitHub](https://github.com/richardo2016) · [Ruban Labs](https://github.com/ruban-labs)
